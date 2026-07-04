@@ -1,0 +1,3 @@
+croo-sdk
+requests
+python-dotenv
